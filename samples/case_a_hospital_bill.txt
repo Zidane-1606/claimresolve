@@ -1,0 +1,14 @@
+SAMPLE CITY CARE HOSPITAL, NAGPUR (FICTIONAL - FOR DEMO USE ONLY)
+FINAL BILL (ITEMISED)
+
+Patient: Ravi Deshmukh
+Admission: 12-10-2026   Discharge: 16-10-2026
+
+Room charges (4 days x Rs. 3,000)            Rs. 12,000
+Doctor and consultant fees                   Rs. 10,000
+Coronary angiography procedure               Rs. 28,000
+Diagnostics (ECG, 2D echo, blood tests)      Rs.  9,000
+Medicines and consumables                    Rs. 14,000
+Nursing and miscellaneous charges            Rs.  7,000
+
+TOTAL                                        Rs. 80,000

@@ -1,0 +1,27 @@
+SAMPLE HEALTH INSURANCE CO. (FICTIONAL - FOR DEMO USE ONLY)
+Claims Department, Mumbai
+
+Date: 02-11-2026
+To: Mr. Ravi Deshmukh, Nagpur, Maharashtra
+
+Subject: Rejection of Claim No. SHI/CL/2026/004517
+
+Policy number: SHI/HP/2021/118203
+Patient: Ravi Deshmukh
+Hospital: Sample City Care Hospital, Nagpur
+Admission: 12-10-2026   Discharge: 16-10-2026
+Amount claimed: Rs. 80,000
+
+Dear Sir,
+
+We have reviewed your claim for hospitalisation at Sample City Care Hospital.
+
+Our medical team notes that the patient has a history of essential hypertension, which is a pre-existing disease. The waiting period for pre-existing diseases has not been satisfied. Hence the claim is not admissible under Clause 4.2 of the policy.
+
+The claim is rejected in full. Amount payable: Rs. 0.
+
+If you disagree with this decision, you may write to us as per the policy terms.
+
+Yours faithfully,
+Claims Manager
+Sample Health Insurance Co.

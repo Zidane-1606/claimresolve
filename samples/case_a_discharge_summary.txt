@@ -1,0 +1,16 @@
+SAMPLE CITY CARE HOSPITAL, NAGPUR (FICTIONAL - FOR DEMO USE ONLY)
+DISCHARGE SUMMARY
+
+Patient name: Ravi Deshmukh        Age/Sex: 52 / Male
+Admission date: 12-10-2026         Discharge date: 16-10-2026
+Treating doctor: Dr. A. Sharma, Consultant Cardiologist
+
+Reason for admission: Chest pain with raised blood pressure.
+History: Known case of essential hypertension since 2020, on regular medication. Hypertension was declared at the time of buying the health policy in 2021.
+Investigations: ECG, 2D echo, blood tests, coronary angiography.
+Procedure done: Coronary angiography on 13-10-2026. Findings showed mild blockage, managed with medicines.
+Diagnosis at discharge: Unstable angina with hypertension.
+Condition at discharge: Stable.
+Advice: Continue medicines, low-salt diet, review after 2 weeks.
+
+Signed: Dr. A. Sharma
