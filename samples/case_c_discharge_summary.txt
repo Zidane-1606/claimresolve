@@ -1,0 +1,15 @@
+SAMPLE CITY CARE HOSPITAL, NAGPUR (FICTIONAL - FOR DEMO USE ONLY)
+DISCHARGE SUMMARY
+
+Patient name: Meera Joshi          Age/Sex: 29 / Female
+Admission date: 20-11-2026         Discharge date: 21-11-2026
+Treating doctor: Dr. K. Rao, Plastic Surgeon
+
+Reason for admission: Planned rhinoplasty (nose reshaping) at the patient's request to improve appearance.
+History: No history of accident or injury to the nose. No documented breathing problem. No history of cancer.
+Procedure done: Cosmetic rhinoplasty under general anaesthesia on 20-11-2026.
+Diagnosis at discharge: Aesthetic nasal deformity (elective).
+Condition at discharge: Stable.
+Advice: Nasal splint for 7 days, review after 1 week.
+
+Signed: Dr. K. Rao

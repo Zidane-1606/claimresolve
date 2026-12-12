@@ -1,0 +1,14 @@
+SAMPLE CITY CARE HOSPITAL, NAGPUR (FICTIONAL - FOR DEMO USE ONLY)
+FINAL BILL (ITEMISED)
+
+Patient: Meera Joshi
+Admission: 20-11-2026   Discharge: 21-11-2026
+
+Room charges (1 day x Rs. 3,000)             Rs.   3,000
+Surgeon fees                                 Rs.  45,000
+Anaesthesia fees                             Rs.  12,000
+Operation theatre charges                    Rs.  30,000
+Medicines and consumables                    Rs.  18,000
+Nursing and miscellaneous charges            Rs.  12,000
+
+TOTAL                                        Rs. 1,20,000

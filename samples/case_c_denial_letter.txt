@@ -1,0 +1,27 @@
+SAMPLE HEALTH INSURANCE CO. (FICTIONAL - FOR DEMO USE ONLY)
+Claims Department, Mumbai
+
+Date: 05-12-2026
+To: Ms. Meera Joshi, Nagpur, Maharashtra
+
+Subject: Rejection of Claim No. SHI/CL/2026/005263
+
+Policy number: SHI/HP/2022/203541
+Patient: Meera Joshi
+Hospital: Sample City Care Hospital, Nagpur
+Admission: 20-11-2026   Discharge: 21-11-2026
+Amount claimed: Rs. 1,20,000
+
+Dear Madam,
+
+We have reviewed your claim for hospitalisation at Sample City Care Hospital.
+
+The procedure performed, rhinoplasty, was done for cosmetic reasons. Cosmetic surgery is a permanent exclusion under Clause 5.1 of the policy and is not payable at any time.
+
+The claim is rejected in full. Amount payable: Rs. 0.
+
+If you disagree with this decision, you may write to us as per the policy terms.
+
+Yours faithfully,
+Claims Manager
+Sample Health Insurance Co.
